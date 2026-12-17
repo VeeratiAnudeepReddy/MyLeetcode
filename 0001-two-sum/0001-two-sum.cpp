@@ -12,6 +12,6 @@ public:
             num_map[nums[i]] = i;
         }
 
-        return {}; // Not reachable
+        return {}; 
     }
 };
