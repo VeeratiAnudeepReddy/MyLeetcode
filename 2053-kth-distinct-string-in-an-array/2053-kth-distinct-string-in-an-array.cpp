@@ -12,7 +12,8 @@ public:
                 ans=s;
                 k--;
             }
+            if(k==0)return ans;
         }
-        return (k==0)?ans: "";
+        return  "";
     }
 };
